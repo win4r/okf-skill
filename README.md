@@ -1,5 +1,3 @@
-# [🚀观看我的哔哩哔哩视频](https://space.bilibili.com/3493277319825652)
-
 # OKF Skill — a stronger Claude Code skill set for the Open Knowledge Format
 
 A Claude Code plugin for working with **[Open Knowledge Format (OKF)](https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf)** v0.1 — Google Cloud's open spec for representing knowledge as a directory of Markdown files with YAML frontmatter (the "LLM-wiki" pattern). It helps you **create, maintain, validate, migrate, and visualize** OKF bundles.
